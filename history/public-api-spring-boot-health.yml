@@ -1,7 +1,7 @@
 url: https://api.hubpay.ae/actuator/health/liveness
 status: up
 code: 200
-responseTime: 707
-lastUpdated: 2026-12-26T16:35:04.361Z
+responseTime: 919
+lastUpdated: 2026-12-26T17:08:00.249Z
 startTime: 2026-09-14T20:39:09.610Z
 generator: Upptime <https://github.com/upptime/upptime>
